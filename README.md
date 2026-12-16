@@ -20,7 +20,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e gosto de construir
 ## 🚀 Projetos em destaque
 
 ### ⚽ [Fut Raiz](https://github.com/estevaosilvaa86-droid/Fut-raiz)
-Sistema para o futsal amador: partida ao vivo com cronômetro e cartões, ranking por XP com níveis, perfil de cada jogador e histórico das noites. Está no ar e é usado toda semana.
+Sistema para o futsal amador: partida ao vivo com cronômetro e cartões, ranking por XP com níveis, perfil de cada jogador e histórico das noites. Está no ar, em produção.
 **Python · FastAPI · PostgreSQL · JavaScript · Docker** — [ver online](https://fut-raiz.onrender.com)
 
 ### 💰 [Finance DevCore](https://github.com/estevaosilvaa86-droid/finance_black)
